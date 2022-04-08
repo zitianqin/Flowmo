@@ -24,7 +24,7 @@ function start() {
 	elapsedTime = Date.now() - startTime;
 	document.getElementById("timer").innerHTML = timeToString(elapsedTime);
 	focusTime = elapsedTime / 5;
-	}, 100);
+	}, 25);
 	
 	play_or_pause_span.textContent = 'Stop';
 	status_span.textContent = 'Time to focus!';
@@ -48,7 +48,7 @@ function startRest() {
 		stopRest();
 	}
 	document.getElementById("timer").innerHTML = timeToString(elapsedTime);
-	}, 100);
+	}, 25);
 	play_or_pause_span.textContent = 'End Break';
 }
 
